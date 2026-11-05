@@ -7,9 +7,9 @@
   "nuitka_download_url": "",
   "compiler": "pyinstaller",
   "beta_users": "",
-  "pyinstaller_sha256": "sha256:4436311631001f980e3691defc294b181fd9857f20fcf47795419ceba15d3450",
-  "apk_sha256": "sha256:181e8d35b83fe00b508a4743a32e287b4d25365bfe875ae901c41d51c1def675",
+  "pyinstaller_sha256": "sha256:0cdb9d678abda34544a2dde62afdf05485c864ff8bc5ee108e0dc63aa207d08a",
+  "apk_sha256": "sha256:7924037261e4d41d1bea1ee7a2559abd8cf01edb3ce06fce9faa9d54f7b117b2",
   "nuitka_sha256": "",
   "github_release": "https://github.com/gean96/CC_Tools-mirror/releases/latest",
-  "updated_at": "2026-10-20T12:31:47Z"
+  "updated_at": "2026-11-05T16:31:53Z"
 }
